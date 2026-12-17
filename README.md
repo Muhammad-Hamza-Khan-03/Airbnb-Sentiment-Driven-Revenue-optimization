@@ -1,10 +1,10 @@
 ## Airbnb-Sentiment-Driven-Revenue-optimization
 
 #### Project Description:
-Welcome to the Airbnb Property Ranking and Revenue Prediction Project! This project aims to enhance user experience and optimize revenue for hosts on the Airbnb platform through data-driven insights and machine learning techniques.
+Data science experiment on how review sentiment and traditional ratings relate to property ranking and revenue prediction. The notebook explores associations; it does not establish a causal revenue uplift.
 
 #### Objective:
-The main objective is the betterment of user experience by providing more accurate property recommendations based on review sentiments, alongside traditional ratings. Additionally, we aim to predict property revenues more effectively by computing the review sentiments compared to the property ratings given by users.
+The main objective is the betterment of user experience by providing more accurate property recommendations based on review sentiments, alongside traditional ratings. Additionally, we aim to explore whether review sentiment is informative for revenue prediction by computing the review sentiments compared to the property ratings given by users.
 
 ### Models Used:
 
